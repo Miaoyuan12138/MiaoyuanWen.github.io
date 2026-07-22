@@ -52,6 +52,9 @@
       </div>
 
       <aside class="hero-panel reveal">
+        <div class="profile-image-wrap">
+          <img src="assets/profile.jpg" alt="Portrait of Miaoyuan Wen" class="profile-image" />
+        </div>
         <div class="panel-topline"></div>
         <p class="panel-label">Portfolio Focus</p>
         <ul class="focus-list">
@@ -64,22 +67,45 @@
       </aside>
     </section>
     
-    <section class="section status-section reveal">
-      <p class="eyebrow">Now Building</p>
-      <h2>Current portfolio sprint</h2>
+    <section id="now-building" class="section status-section reveal">
+      <div class="status-header">
+        <div>
+          <p class="eyebrow">Now Building</p>
+          <h2>Current workbench</h2>
+        </div>
+        <p>
+          A small set of active projects I am using to explore health data science,
+          biomedical data systems, and movement-based health analytics before graduate school.
+        </p>
+      </div>
+
       <div class="status-grid">
-        <div>
-          <strong>Health Risk Modeling</strong>
-          <span>CDC PLACES county-level analysis, pivoting long-format public health data into an interpretable modeling table.</span>
-        </div>
-        <div>
-          <strong>Personal Movement Atlas</strong>
-          <span>Designing a privacy-aware self-tracking system using Apple Watch, WHOOP, Strava, and manual sport logs.</span>
-        </div>
-        <div>
-          <strong>Enzyme Data Quality</strong>
-          <span>Planning a reproducible pipeline for enzyme reaction records, identifier coverage, and biological data validation.</span>
-        </div>
+        <article class="status-card">
+          <span class="status-label">01 · Public Health</span>
+          <h3>Health Risk Modeling</h3>
+          <p>
+            CDC PLACES county-level analysis, transforming long-format public health data
+            into an interpretable table for visualization and modeling.
+          </p>
+        </article>
+
+        <article class="status-card">
+          <span class="status-label">02 · Personal Health Data</span>
+          <h3>Personal Movement Atlas</h3>
+          <p>
+            A privacy-aware self-tracking system using Apple Watch, WHOOP, Strava,
+            and manual sport logs to study movement, recovery, and place.
+          </p>
+        </article>
+
+        <article class="status-card">
+          <span class="status-label">03 · Bioinformatics</span>
+          <h3>Enzyme Data Quality</h3>
+          <p>
+            A reproducible pipeline for enzyme reaction records, identifier coverage,
+            duplicate detection, and biological data validation.
+          </p>
+        </article>
       </div>
     </section>
 

@@ -30,15 +30,7 @@ https://miaoyuan12138.github.io/MiaoyuanWen.github.io/
 
 ## Things to update first
 
-In `index.html`, replace:
-
-```text
-YOUR_EMAIL@example.com
-YOUR-LINKEDIN
-resume.pdf
-```
-
-Also update project links when each repository is ready.
+update project links when each repository is ready.
 
 ## Possible future repositories
 
@@ -55,7 +47,6 @@ health-ai-governance-eval
 
 # Possible future website upgrades
 
-- Add a real `resume.pdf`
 - Add project screenshots
 - Add separate project pages
 - Add a `/writing` folder for blog posts
