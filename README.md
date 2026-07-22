@@ -1,6 +1,6 @@
 # Miaoyuan Wen Portfolio Website
 
-This repository contains my personal portfolio website for health data science, biomedical data projects, machine learning, research interests, and future project writeups.
+Personal portfolio website for health data science, biomedical data systems, interpretable machine learning, movement analytics, and responsible AI.
 
 Website URL:
 
@@ -8,13 +8,15 @@ Website URL:
 https://miaoyuan12138.github.io/MiaoyuanWen.github.io/
 ```
 
-## What this website includes
+## Overview
 
-- Short personal introduction
-- Featured project placeholders
-- Research interest section
-- Writing / blog placeholders
-- Roadmap section
+This website is designed as a public-facing portfolio for professors, research groups, recruiters, and collaborators. It includes:
+
+- A concise academic/professional introduction
+- Current project workbench
+- Selected project directions
+- Research interests
+- Writing placeholders
 - Contact links
 - Responsive design for desktop and mobile
 
@@ -28,28 +30,45 @@ https://miaoyuan12138.github.io/MiaoyuanWen.github.io/
 └── README.md
 ```
 
-## Things to update first
+## Optional folders
 
-update project links when each repository is ready.
+Create these folders when ready:
 
-## Possible future repositories
+```text
+assets/
+  profile.jpg
+
+files/
+  resume.pdf
+```
+
+If `assets/profile.jpg` does not exist yet, the homepage will show a clean placeholder instead of a broken image.
+
+## Current project directions
 
 ```text
 health-risk-modeling
-clinical-ed-triage-demo
+personal-movement-atlas
 enzyme-data-quality
 movement-activity-recognition
-personal-movement-log
 crime-health-place-analysis
-animal-shelter-outcomes
 health-ai-governance-eval
 ```
 
-# Possible future website upgrades
+## Maintenance notes
 
-- Add project screenshots
+When a project repository is ready, update the matching card link in `index.html`.
+
+The current Health Risk Modeling card already points to:
+
+```text
+https://github.com/Miaoyuan12138/health-risk-modeling
+```
+
+## Future upgrades
+
+- Add project screenshots or figures
 - Add separate project pages
 - Add a `/writing` folder for blog posts
-- Add a `/assets` folder for images
 - Add Google Scholar or ORCID later
-- Add project demos or dashboard links
+- Add dashboard links when projects are ready

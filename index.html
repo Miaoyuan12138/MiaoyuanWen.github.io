@@ -3,390 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Miaoyuan Wen's portfolio in health data science, biomedical data systems, machine learning, synthetic biology data, and movement analytics."
-  />
+  <meta name="description" content="Miaoyuan Wen's portfolio in health data science, biomedical data systems, interpretable machine learning, synthetic biology data, movement analytics, and responsible AI." />
+  <meta name="theme-color" content="#f6f1e9" />
   <title>Miaoyuan Wen | Health Data Science Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
   <header class="site-header">
     <nav class="nav">
-      <a class="brand" href="#top" aria-label="Go to homepage">
-        <span class="brand-mark">MW</span>
-        <span class="brand-text">Miaoyuan Wen</span>
-      </a>
-
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        ☰
-      </button>
-
+      <a class="brand" href="#top" aria-label="Go to homepage"><span class="brand-mark">MW</span><span class="brand-text">Miaoyuan Wen</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
       <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#research">Research</a>
-        <a href="#writing">Writing</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#workbench">Workbench</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
-
   <main id="top">
     <section class="hero section">
       <div class="hero-content reveal">
         <p class="eyebrow">Incoming Harvard Health Data Science Master's Student</p>
-        <h1>Building data systems that connect health, biology, behavior, and real-world decisions.</h1>
-        <p class="hero-subtitle">
-          I am interested in health data science, biomedical data pipelines, interpretable machine learning,
-          synthetic biology data, movement analytics, embodied cognition, and responsible AI.
-        </p>
-
+        <h1>Turning messy health, biology, and movement data into trustworthy evidence.</h1>
+        <p class="hero-subtitle">I build reproducible data pipelines, interpretable models, and clear visual stories for questions in public health, biomedical data systems, synthetic biology, movement analytics, and responsible AI.</p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">View Projects</a>
           <a class="button secondary" href="files/resume.pdf" target="_blank" rel="noreferrer">Resume / CV</a>
           <a class="button ghost" href="https://github.com/Miaoyuan12138" target="_blank" rel="noreferrer">GitHub</a>
         </div>
+        <div class="hero-tags" aria-label="Portfolio focus areas"><span>Health Data Science</span><span>Biomedical Data Quality</span><span>Interpretable ML</span><span>Movement Analytics</span></div>
       </div>
-
-      <aside class="hero-panel reveal">
-        <div class="profile-image-wrap">
-          <img src="assets/profile.jpg" alt="Portrait of Miaoyuan Wen" class="profile-image" />
+      <aside class="profile-card reveal">
+        <div class="portrait-frame">
+          <img src="assets/profile.jpg" alt="Portrait of Miaoyuan Wen" class="profile-image" onerror="this.closest('.portrait-frame').classList.add('no-photo'); this.remove();" />
+          <div class="portrait-placeholder"><span>MW</span><small>Add profile photo at assets/profile.jpg</small></div>
         </div>
-        <div class="panel-topline"></div>
-        <p class="panel-label">Portfolio Focus</p>
-        <ul class="focus-list">
-          <li><span>01</span> Reproducible health data science</li>
-          <li><span>02</span> Biomedical and enzyme data quality</li>
-          <li><span>03</span> Interpretable machine learning</li>
-          <li><span>04</span> Movement, wearables, and embodied health</li>
-          <li><span>05</span> AI governance and model reliability</li>
-        </ul>
+        <div class="profile-card-body">
+          <p class="panel-label">Current focus</p>
+          <p>Exploring health data science through portfolio projects that connect public health, biological data systems, and embodied personal health data.</p>
+        </div>
       </aside>
     </section>
-    
-    <section id="now-building" class="section status-section reveal">
-      <div class="status-header">
-        <div>
-          <p class="eyebrow">Now Building</p>
-          <h2>Current workbench</h2>
-        </div>
-        <p>
-          A small set of active projects I am using to explore health data science,
-          biomedical data systems, and movement-based health analytics before graduate school.
-        </p>
-      </div>
-
-      <div class="status-grid">
-        <article class="status-card">
-          <span class="status-label">01 · Public Health</span>
-          <h3>Health Risk Modeling</h3>
-          <p>
-            CDC PLACES county-level analysis, transforming long-format public health data
-            into an interpretable table for visualization and modeling.
-          </p>
-        </article>
-
-        <article class="status-card">
-          <span class="status-label">02 · Personal Health Data</span>
-          <h3>Personal Movement Atlas</h3>
-          <p>
-            A privacy-aware self-tracking system using Apple Watch, WHOOP, Strava,
-            and manual sport logs to study movement, recovery, and place.
-          </p>
-        </article>
-
-        <article class="status-card">
-          <span class="status-label">03 · Bioinformatics</span>
-          <h3>Enzyme Data Quality</h3>
-          <p>
-            A reproducible pipeline for enzyme reaction records, identifier coverage,
-            duplicate detection, and biological data validation.
-          </p>
-        </article>
-      </div>
-    </section>
-
     <section id="about" class="section about-grid">
-      <div class="section-kicker reveal">
-        <p class="eyebrow">About</p>
-        <h2>Exploring many directions, grounded in one core practice: making messy data trustworthy.</h2>
-      </div>
-
+      <div class="section-kicker reveal"><p class="eyebrow">About</p><h2>Exploring many directions, grounded in one core practice: making data trustworthy.</h2></div>
       <div class="about-copy reveal">
-        <p>
-          I like projects where data is messy, real, and meaningful. My work often starts with cleaning and
-          understanding the data, then building models, visualizations, and explanations that other people can trust.
-        </p>
-        <p>
-          I am exploring several directions before graduate school: public health modeling, clinical data,
-          synthetic biology databases, movement data, criminology and social determinants of health, and animal-care data.
-        </p>
-
-        <div class="mini-stats">
-          <div>
-            <strong>Health</strong>
-            <span>risk modeling, public health, clinical data</span>
-          </div>
-          <div>
-            <strong>Biology</strong>
-            <span>enzyme data, reaction records, identifiers</span>
-          </div>
-          <div>
-            <strong>Behavior</strong>
-            <span>movement, cognition, safety, decision-making</span>
-          </div>
-        </div>
+        <p>I like projects where data is real, messy, and meaningful. My work usually starts with understanding what the data actually represents, then building cleaned datasets, models, figures, and explanations that other people can inspect and reuse.</p>
+        <p>Before starting graduate school, I am using project-based exploration to compare directions across public health modeling, biomedical data pipelines, movement and wearable data, social determinants of health, and responsible AI.</p>
+        <div class="mini-stats"><div><strong>Health</strong><span>risk modeling, public health, clinical-style data</span></div><div><strong>Biology</strong><span>enzyme data, reaction records, identifier coverage</span></div><div><strong>Behavior</strong><span>movement, cognition, place, decision-making</span></div></div>
       </div>
     </section>
-
+    <section id="workbench" class="section workbench-section reveal">
+      <div class="status-header"><div><p class="eyebrow">Now Building</p><h2>Current workbench</h2></div><p>A focused set of active projects I am using to build technical skill, test research interests, and prepare for future research and data science opportunities.</p></div>
+      <div class="status-grid">
+        <article class="status-card"><span class="status-label">01 · Public Health</span><h3>Health Risk Modeling</h3><p>CDC PLACES county-level analysis, transforming long-format public health data into an interpretable table for visualization, clustering, and responsible modeling.</p></article>
+        <article class="status-card"><span class="status-label">02 · Personal Health Data</span><h3>Personal Movement Atlas</h3><p>A privacy-aware self-tracking system using Apple Watch, WHOOP, Strava, and manual sport logs to study movement, recovery, place, and embodied health.</p></article>
+        <article class="status-card"><span class="status-label">03 · Bioinformatics</span><h3>Enzyme Data Quality</h3><p>A reproducible pipeline for enzyme reaction records, identifier coverage, duplicate detection, and biological data validation.</p></article>
+      </div>
+    </section>
     <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Projects</p>
-        <h2>Featured project directions</h2>
-        <p>
-          These cards are placeholders for repositories I am actively building. Each project is designed to test a
-          different possible direction in health data science.
-        </p>
-      </div>
-
-      <div class="filter-bar reveal" aria-label="Project filters">
-        <button class="filter-button active" data-filter="all">All</button>
-        <button class="filter-button" data-filter="health">Health</button>
-        <button class="filter-button" data-filter="biology">Biology</button>
-        <button class="filter-button" data-filter="movement">Movement</button>
-        <button class="filter-button" data-filter="society">Society</button>
-      </div>
-
+      <div class="section-heading reveal"><p class="eyebrow">Projects</p><h2>Selected project directions</h2><p>Each project is designed to show a different part of my skill set: reproducible pipelines, modeling, visualization, domain reasoning, and careful interpretation.</p></div>
+      <div class="filter-bar reveal" aria-label="Project filters"><button class="filter-button active" data-filter="all">All</button><button class="filter-button" data-filter="health">Health</button><button class="filter-button" data-filter="biology">Biology</button><button class="filter-button" data-filter="movement">Movement</button><button class="filter-button" data-filter="society">Society</button></div>
       <div class="project-grid">
-        <article class="project-card reveal" data-category="health">
-          <div class="project-meta">
-            <span>Health ML</span>
-            <span>Public Health</span>
-          </div>
-          <h3>Health Risk Modeling</h3>
-          <p>
-            A public health data project using interpretable models to study disease risk, missing data,
-            calibration, subgroup performance, and responsible communication.
-          </p>
-          <div class="project-stack">Python · pandas · scikit-learn · visualization</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="health">
-          <div class="project-meta">
-            <span>Clinical Data</span>
-            <span>EHR-style Tables</span>
-          </div>
-          <h3>Clinical ED Triage Demo</h3>
-          <p>
-            A small clinical-data pipeline that joins emergency department tables, studies triage variables,
-            and explains what can and cannot be inferred from limited patient data.
-          </p>
-          <div class="project-stack">SQL logic · cohort design · missingness · ethics</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal featured" data-category="biology">
-          <div class="project-meta">
-            <span>Bioinformatics</span>
-            <span>Data Quality</span>
-          </div>
-          <h3>Enzyme Data Quality</h3>
-          <p>
-            A reproducible pipeline for enzyme and reaction data focused on identifier mapping, duplicate detection,
-            coverage analysis, and silent data-quality failures.
-          </p>
-          <div class="project-stack">Python · Polars · JSON · UniProt · validation</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="movement">
-          <div class="project-meta">
-            <span>Wearables</span>
-            <span>Embodied Data</span>
-          </div>
-          <h3>Movement Activity Recognition</h3>
-          <p>
-            A sensor-data project classifying human activity from phone accelerometer and gyroscope signals,
-            with a connection to sports, robotics, and embodied cognition.
-          </p>
-          <div class="project-stack">Time series · classification · model comparison</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="movement">
-          <div class="project-meta">
-            <span>Personal Data</span>
-            <span>Sports Health</span>
-          </div>
-          <h3>Personal Movement Log</h3>
-          <p>
-            A long-term self-tracking project about running, biking, climbing, fatigue, sleep, mood,
-            and training load as exploratory health data.
-          </p>
-          <div class="project-stack">Dashboard · time series · personal analytics</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="society">
-          <div class="project-meta">
-            <span>Criminology</span>
-            <span>Public Health</span>
-          </div>
-          <h3>Safety, Place, and Health</h3>
-          <p>
-            A careful analysis of public safety, neighborhood context, and health indicators, focused on measurement,
-            bias, and social determinants rather than simplistic crime prediction.
-          </p>
-          <div class="project-stack">Geospatial data · visualization · ethics</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="society">
-          <div class="project-meta">
-            <span>Animal Care</span>
-            <span>Applied Data</span>
-          </div>
-          <h3>Animal Shelter Outcomes</h3>
-          <p>
-            A humane data project studying animal shelter intakes, outcomes, adoption flow, and length of stay
-            using public shelter data.
-          </p>
-          <div class="project-stack">Data joins · classification · dashboard</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
-
-        <article class="project-card reveal" data-category="health">
-          <div class="project-meta">
-            <span>AI Governance</span>
-            <span>Health AI</span>
-          </div>
-          <h3>Health AI Governance Evaluation</h3>
-          <p>
-            A rubric-based evaluation project for health-related AI outputs, focusing on uncertainty,
-            citation quality, overclaiming, privacy, and safety.
-          </p>
-          <div class="project-stack">Evaluation design · rubric · risk analysis</div>
-          <a href="#" class="card-link">Repository coming soon →</a>
-        </article>
+        <article class="project-card reveal featured" data-category="health"><div class="project-meta"><span>Active</span><span>Public Health</span></div><h3>Health Risk Modeling</h3><p>An exploratory health data science project using CDC PLACES county-level data to study chronic disease, behavioral risk factors, missingness, and interpretable public health patterns.</p><div class="project-stack">Python · pandas · visualization · responsible interpretation</div><a href="https://github.com/Miaoyuan12138/health-risk-modeling" class="card-link" target="_blank" rel="noreferrer">View repository →</a></article>
+        <article class="project-card reveal featured" data-category="movement"><div class="project-meta"><span>Designing</span><span>Wearables</span></div><h3>Personal Movement Atlas</h3><p>A personal health data project integrating Apple Watch, WHOOP, Strava, and manual reflections to analyze running, biking, climbing, sleep, recovery, training load, mood, and place.</p><div class="project-stack">Time series · dashboard · privacy-aware personal data</div><a href="#workbench" class="card-link">Project scope →</a></article>
+        <article class="project-card reveal" data-category="biology"><div class="project-meta"><span>Bioinformatics</span><span>Data Quality</span></div><h3>Enzyme Data Quality</h3><p>A reproducible pipeline for enzyme and reaction data focused on identifier mapping, duplicate detection, coverage analysis, and silent data-quality failures.</p><div class="project-stack">Python · Polars · JSON · UniProt · validation</div><a href="#workbench" class="card-link">Planned repository →</a></article>
+        <article class="project-card reveal" data-category="movement"><div class="project-meta"><span>Sensors</span><span>Embodied Data</span></div><h3>Movement Activity Recognition</h3><p>A sensor-data project classifying human activity from accelerometer and gyroscope signals, with a connection to sports, robotics, and embodied cognition.</p><div class="project-stack">Classification · sensor features · model comparison</div><a href="#contact" class="card-link">Coming soon →</a></article>
+        <article class="project-card reveal" data-category="society"><div class="project-meta"><span>Criminology</span><span>Social Determinants</span></div><h3>Safety, Place, and Health</h3><p>A careful analysis of public safety, neighborhood context, and health indicators, focused on measurement, bias, and social determinants rather than simplistic prediction.</p><div class="project-stack">Geospatial data · visualization · ethics</div><a href="#research" class="card-link">Research direction →</a></article>
+        <article class="project-card reveal" data-category="health"><div class="project-meta"><span>Responsible AI</span><span>Evaluation</span></div><h3>Health AI Governance Evaluation</h3><p>A rubric-based evaluation project for health-related AI outputs, focusing on uncertainty, citation quality, causal overclaiming, privacy, and safety.</p><div class="project-stack">Evaluation design · rubric · risk analysis</div><a href="#writing" class="card-link">Writing coming soon →</a></article>
       </div>
     </section>
-
-    <section id="research" class="section research-section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Research Interests</p>
-        <h2>Questions I want to explore</h2>
-      </div>
-
-      <div class="research-grid">
-        <div class="research-card reveal">
-          <span class="number">01</span>
-          <h3>How do we make messy health data trustworthy?</h3>
-          <p>Data cleaning, missingness, validation, cohort design, and reproducible pipelines.</p>
-        </div>
-
-        <div class="research-card reveal">
-          <span class="number">02</span>
-          <h3>How can biological data systems reveal useful patterns?</h3>
-          <p>Enzyme databases, reaction participants, identifiers, protein function, and synthetic biology data.</p>
-        </div>
-
-        <div class="research-card reveal">
-          <span class="number">03</span>
-          <h3>How should models communicate uncertainty?</h3>
-          <p>Interpretability, calibration, causal caution, fairness, and health AI governance.</p>
-        </div>
-
-        <div class="research-card reveal">
-          <span class="number">04</span>
-          <h3>How does the body become a data system?</h3>
-          <p>Wearables, movement, sports health, embodied cognition, robotics data, and behavior.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="writing" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Writing</p>
-        <h2>Short notes and technical reflections</h2>
-        <p>Use this section for project writeups, reading notes, and short essays.</p>
-      </div>
-
-      <div class="writing-list reveal">
-        <a class="writing-item" href="#">
-          <div>
-            <h3>Prediction vs. Causation in Health Data Science</h3>
-            <p>A short explanation of why accurate models do not automatically prove causal effects.</p>
-          </div>
-          <span>Coming soon</span>
-        </a>
-
-        <a class="writing-item" href="#">
-          <div>
-            <h3>Why Biological Data Pipelines Fail Silently</h3>
-            <p>Notes from building enzyme-data pipelines: duplicates, identifier gaps, and one-to-many joins.</p>
-          </div>
-          <span>Coming soon</span>
-        </a>
-
-        <a class="writing-item" href="#">
-          <div>
-            <h3>My Body as a Data System</h3>
-            <p>A reflection on movement, sports, fatigue, and what personal health data can and cannot show.</p>
-          </div>
-          <span>Coming soon</span>
-        </a>
-      </div>
-    </section>
-
-    <section id="roadmap" class="section roadmap-section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Roadmap</p>
-        <h2>What I am building before graduate school</h2>
-      </div>
-
-      <div class="timeline reveal">
-        <div class="timeline-item">
-          <span>Phase 1</span>
-          <h3>Build public portfolio structure</h3>
-          <p>Launch this website, organize GitHub repositories, and publish starter README files.</p>
-        </div>
-        <div class="timeline-item">
-          <span>Phase 2</span>
-          <h3>Complete three core projects</h3>
-          <p>Health risk modeling, enzyme data quality, and movement activity recognition.</p>
-        </div>
-        <div class="timeline-item">
-          <span>Phase 3</span>
-          <h3>Polish research and job materials</h3>
-          <p>Prepare project summaries, resume, research CV, cold emails, and interview stories.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section reveal">
-      <p class="eyebrow">Contact</p>
-      <h2>Open to research, data science projects, and collaboration.</h2>
-      <p>
-        I am especially interested in projects involving health data, biomedical data systems,
-        interpretable machine learning, movement analytics, and responsible AI.
-      </p>
-
-      <div class="contact-links">
-        <a href="mailto:mwen@hsph.harvard.edu or wenmiaoyuan12138@gmail.com">Email</a>
-        <a href="https://github.com/Miaoyuan12138" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/miaoyuan-wen-43774a423/" target="_blank" rel="noreferrer">LinkedIn</a>
-      </div>
-    </section>
+    <section id="research" class="section research-section"><div class="section-heading reveal"><p class="eyebrow">Research Interests</p><h2>Questions I want to explore</h2></div><div class="research-grid"><div class="research-card reveal"><span class="number">01</span><h3>How do we make messy health data trustworthy?</h3><p>Data cleaning, missingness, validation, cohort design, and reproducible pipelines.</p></div><div class="research-card reveal"><span class="number">02</span><h3>How can biological data systems reveal useful patterns?</h3><p>Enzyme databases, reaction participants, identifiers, protein function, and synthetic biology data.</p></div><div class="research-card reveal"><span class="number">03</span><h3>How should models communicate uncertainty?</h3><p>Interpretability, calibration, causal caution, fairness, and health AI governance.</p></div><div class="research-card reveal"><span class="number">04</span><h3>How does the body become a data system?</h3><p>Wearables, movement, sports health, embodied cognition, robotics data, and behavior.</p></div></div></section>
+    <section class="section contribution-section reveal"><div class="section-heading compact"><p class="eyebrow">How I Can Contribute</p><h2>Useful in research groups and data teams</h2></div><div class="contribution-grid"><div><strong>Build</strong><span>clean datasets, scripts, pipelines, dashboards</span></div><div><strong>Analyze</strong><span>missingness, model behavior, subgroup patterns</span></div><div><strong>Communicate</strong><span>figures, project writeups, limitations, next steps</span></div></div></section>
+    <section id="writing" class="section"><div class="section-heading reveal"><p class="eyebrow">Writing</p><h2>Short notes and technical reflections</h2><p>Project writeups, reading notes, and short essays will live here as the portfolio grows.</p></div><div class="writing-list reveal"><a class="writing-item" href="#"><div><h3>Prediction vs. Causation in Health Data Science</h3><p>Why accurate models do not automatically prove causal effects.</p></div><span>Drafting</span></a><a class="writing-item" href="#"><div><h3>Why Biological Data Pipelines Fail Silently</h3><p>Notes from enzyme-data pipelines: duplicates, identifier gaps, and one-to-many joins.</p></div><span>Planned</span></a><a class="writing-item" href="#"><div><h3>My Body as a Data System</h3><p>A reflection on movement, sports, fatigue, and what personal health data can and cannot show.</p></div><span>Planned</span></a></div></section>
+    <section id="contact" class="section contact-section reveal"><p class="eyebrow">Contact</p><h2>Open to research, data science projects, and collaboration.</h2><p>I am especially interested in opportunities involving health data, biomedical data systems, interpretable machine learning, movement analytics, and responsible AI.</p><div class="contact-links"><a href="mailto:wenmiaoyuan12138@gmail.com">Email</a><a href="https://github.com/Miaoyuan12138" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/miaoyuan-wen-43774a423/" target="_blank" rel="noreferrer">LinkedIn</a></div></section>
   </main>
-
-  <footer class="footer">
-    <p>© <span id="year"></span> Miaoyuan Wen. Built with GitHub Pages.</p>
-  </footer>
-
+  <footer class="footer"><p>© <span id="year"></span> Miaoyuan Wen. Built with GitHub Pages.</p></footer>
   <script src="script.js"></script>
 </body>
 </html>
